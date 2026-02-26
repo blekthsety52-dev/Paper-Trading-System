@@ -1,0 +1,5 @@
+{
+  "name": "Paper Trading System",
+  "description": "A comprehensive paper trading platform that simulates real-time stock market trading with virtual cash, portfolio tracking, and real-time market data.",
+  "requestFramePermissions": []
+}
